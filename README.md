@@ -32,3 +32,5 @@ npm run dev
 
 **Live Demo**
 Deployed using Vercel
+https://scroll-hero-animation-iota.vercel.app/
+
