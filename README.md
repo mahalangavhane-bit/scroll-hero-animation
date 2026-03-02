@@ -1,16 +1,34 @@
-# React + Vite
+# Scroll Driven Hero Section Animation
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is a Scroll Driven Hero Section Animation built using React, Tailwind CSS, and GSAP ScrollTrigger.
+The Hero section includes smooth animations that are triggered while scrolling. The animation uses GSAP ScrollTrigger to create a modern interactive landing page experience.
 
-Currently, two official plugins are available:
+Features
+- Full screen hero section
+- Letter space headline
+- Smooth stagger animation on load
+- Scroll based animation using GSAP ScrollTrigger
+- Responsive design
+- Built with React + Vite
+- Styled using Tailwind CSS
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+**Technologies used**
+- React
+- Vite
+- Tailwind CSS
+- GSAP
+- ScrollTrigger
 
-## React Compiler
+**How to run the project**
+1. Clone the repository
+git clone
+https://github.com/mahalangavhane-bit/scroll-hero-animation.git
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
+2. Install dependencies
+npm install
 
-## Expanding the ESLint configuration
+3. Run the development server
+npm run dev
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+**Live Demo**
+Deployed using Vercel
